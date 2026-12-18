@@ -38,5 +38,5 @@ ${data.get('message')}
 Thank you.`;
 
   window.location.href =
-    `mailto:auscotemb@hotmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    `mailto:info@auscotemaintenancegroup.com.au?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
